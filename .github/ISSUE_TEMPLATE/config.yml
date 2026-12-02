@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability Disclosure
+    url: https://github.com/OWNER/REPO/security/advisories/new
+    about: Please report security or privacy vulnerabilities privately instead of opening a public issue.
+  - name: Shizuku & Diagnostic Capabilities Reference
+    url: ../../docs/diagnostic-capabilities.md
+    about: Check Android API restrictions and Shizuku capability limits before opening an issue.
