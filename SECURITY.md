@@ -39,7 +39,7 @@ Bug Passport is engineered around a strict **local-first, zero-telemetry** threa
 
 | Version | Security Updates |
 |---|---|
-| `1.0.x` | Supported |
+| `1.0.0` | Supported |
 
 ---
 
